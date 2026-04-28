@@ -1,2 +1,0 @@
-# varunganji.github.io
-Resume
