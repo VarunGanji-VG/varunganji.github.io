@@ -21,3 +21,68 @@ h1, h2, h3, h4 {
 button, input, select, textarea {
   font-family: inherit;
 }
+/* Cloud Professional Theme */
+:root {
+  --ink: #0f172a;
+  --muted: #64748b;
+  --blue: #2563eb;
+  --cyan: #0891b2;
+  --green: #0d9488;
+  --line: #d8e3f0;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at 85% 10%, #dbeafe, transparent 50%),
+    radial-gradient(ellipse at 0 55%, #ccfbf1, transparent 55%),
+    #f0f6ff;
+  background-attachment: fixed;
+}
+
+header {
+  background: #ffffffed;
+  backdrop-filter: blur(16px);
+}
+
+h1 span {
+  background: linear-gradient(100deg, #2563eb, #0891b2);
+  background-clip: text;
+  color: transparent;
+}
+
+.hero h2,
+.tile h3,
+.job h3,
+.stats strong {
+  font-family: 'Poppins', sans-serif;
+}
+
+.button {
+  background: var(--blue);
+  transition: all 0.25s ease;
+}
+
+.button.green {
+  background: var(--green);
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px #2563eb25;
+}
+
+.tile {
+  background: #ffffff;
+  box-shadow: 0 6px 24px #0f172a08;
+  transition: all 0.25s ease;
+}
+
+.tile:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px #2563eb15;
+}
+
+.tags span {
+  background: #e0edff;
+  color: #1e40af;
+}
