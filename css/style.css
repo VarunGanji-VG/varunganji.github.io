@@ -263,3 +263,160 @@ h1 span {
     animation: none;
   }
 }
+/* Professional Career Timeline */
+
+.career-timeline {
+  position: relative;
+  padding-left: 30px;
+  min-width: 0;
+}
+
+.career-timeline::before {
+  content: "";
+  position: absolute;
+  top: 35px;
+  bottom: 35px;
+  left: 6px;
+  width: 3px;
+  border-radius: 5px;
+  background: linear-gradient(
+    to bottom,
+    #0d9488,
+    #2563eb,
+    #93c5fd
+  );
+}
+
+#experience .job {
+  position: relative;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 28px;
+  margin-bottom: 28px;
+  box-shadow: 0 8px 25px #0f172a08;
+  transition: box-shadow 0.3s ease;
+}
+
+#experience .job:hover {
+  box-shadow: 0 10px 30px #2563eb15;
+}
+
+#experience .job::before {
+  content: "";
+  position: absolute;
+  top: 30px;
+  left: -32px;
+  width: 16px;
+  height: 16px;
+  box-sizing: border-box;
+  background: #2563eb;
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px #dbeafe;
+}
+
+#experience .job:first-child::before {
+  background: #0d9488;
+  box-shadow: 0 0 0 3px #ccfbf1;
+}
+
+#experience .job:last-child {
+  margin-bottom: 0;
+}
+
+#experience .jobtitle {
+  padding-bottom: 16px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+#experience .job h3 {
+  color: var(--ink);
+  font-size: 23px;
+  margin-bottom: 5px;
+}
+
+#experience .jobtitle p {
+  color: var(--blue);
+  font-weight: 600;
+}
+
+.career-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 12px 0 20px;
+}
+
+.career-date {
+  color: #1e40af;
+  background: #eff6ff;
+  padding: 6px 13px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.career-current {
+  color: #047857;
+  background: #d1fae5;
+  padding: 6px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+#experience .job ul {
+  padding-left: 20px;
+}
+
+#experience .job li {
+  font-size: 15px;
+  line-height: 1.85;
+  margin-bottom: 12px;
+}
+
+#experience .job li::marker {
+  color: var(--blue);
+}
+
+#experience .job li strong {
+  color: var(--ink);
+}
+
+#experience .job h4 {
+  margin: 24px 0 12px;
+  color: var(--blue);
+}
+
+/* Mobile Experience Timeline */
+
+@media (max-width: 520px) {
+
+  .career-timeline {
+    padding-left: 22px;
+  }
+
+  .career-timeline::before {
+    left: 4px;
+  }
+
+  #experience .job {
+    padding: 18px;
+  }
+
+  #experience .job::before {
+    left: -26px;
+  }
+
+  #experience .company-logo {
+    width: 80px;
+    height: 48px;
+  }
+
+  #experience .job h3 {
+    font-size: 18px;
+  }
+}
